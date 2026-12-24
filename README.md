@@ -10,6 +10,14 @@
 
 A one-page A4 resume for chartered accountants, finance controllers and finance managers in South Africa and Kenya. Dates and amounts sit right on a clean ruled grid, each role carries a scale of responsibility line (revenue, entities, team), and section titles are set in small capitals under a double rule. Plain petrol blue and charcoal, no photo, easy for applicant tracking systems and clear in black and white.
 
+## Who this is for
+
+A one-page A4 resume for chartered accountants, finance controllers and finance managers in South Africa and Kenya.
+
+## Keywords
+
+Ledgerline resume template, Ledgerline resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
