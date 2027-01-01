@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/ledgerline-resume-template?ref=github)
 
-![Ledgerline Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a28ae7-c277-7388-b9ff-8a1ea14bec92/1797657326287.webp)
+![Ledgerline Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a28ae7-c277-7388-b9ff-8a1ea14bec92/1798793865921.webp)
 
 [Download the sample PDF](ledgerline-resume-template.pdf)
 
